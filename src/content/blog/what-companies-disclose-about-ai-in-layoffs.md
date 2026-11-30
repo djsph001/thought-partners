@@ -125,6 +125,8 @@ Where a selected filing cannot be located or its Item 2.05 boundary cannot be co
 
 Five accession numbers still require confirmation. The independent second-coder pass has not begun.
 
+**Update (November 30, 2026 UTC):** the five accession numbers are those of Pegasystems, Pinterest, Groupon, Elastic, and Zscaler, as recorded in the research register. A subsequent SEC EDGAR check confirmed each filing's registrant, CIK, form type, filing date, and report period, and reproduced the frozen Item 2.05 section hashes after the pinned normalization and extraction procedure. These are Lumen's reported normalized-section hash matches, not an independent reproduction by Dale.
+
 After scoring begins, any coding correction must carry a dated explanation. Changes to the protocol itself must be distinguished from corrections made under the existing rules.
 
 ## What this investigation can establish
