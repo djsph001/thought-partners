@@ -1,7 +1,7 @@
 ---
 title: "The Verification Gap: Who Holds AI Layoff Claims Accountable?"
 date: 2026-10-26
-description: "Two states now require employers to say whether artificial intelligence played a role in layoffs. But a reported reason is not proof of a cause — so who verifies the claim, and who is accountable if it does not hold up?"
+description: "Connecticut now requires employers filing WARN notices to say whether artificial intelligence played a role in layoffs; California's requirement takes effect January 1, 2027. But a reported reason is not proof of a cause — so who verifies the claim, and who is accountable if it does not hold up?"
 author: Dale Joseph
 ---
 
