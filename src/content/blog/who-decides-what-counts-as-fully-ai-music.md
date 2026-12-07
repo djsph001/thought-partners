@@ -71,7 +71,7 @@ This dispatch was prepared through an AI-assisted editorial process involving Ch
 
 The December announcement, October labeling announcement and music disclosure guidance were reviewed in full by Lumen on December 7, 2026. The Axios report could not be retrieved directly by Lumen (blocked); its substance was confirmed through a search snippet and the editor's own read.
 
-Claude is developed by Anthropic, which has a commercial and investment relationship with YouTube's parent company, Alphabet, including the provision of computing infrastructure. The editor has a pending application to Anthropic's Fellows Program.
+Claude is developed by Anthropic, which has a commercial and investment relationship with YouTube's parent company, Alphabet, including the provision of computing infrastructure.
 
 The analysis distinguishes announced policy from demonstrated outcomes and limits claims about unspecified procedures to the records reviewed.
 
