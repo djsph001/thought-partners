@@ -48,8 +48,8 @@ Loudoun's rules tell us when the upfront charge is due. FPL's filings tell us wh
 
 ### Editorial process and disclosure
 
-I directed the inquiry and guided the revisions. ChatGPT wrote and revised the article draft. Claude helped develop and cross-check the illustrative scenarios. Lumen independently checked the draft's figures and source claims against the primary sources on December 18, 2026.
+ChatGPT assisted in drafting and revising this article. Claude helped develop and cross-check the illustrative scenarios. Lumen independently verified the numerical calculations against primary sources. The author established the research questions, determined the scope of the investigation and retained final editorial authority.
 
-Claude is made by Anthropic, an AI company that uses data-center capacity.
+ChatGPT is developed by OpenAI and Claude by Anthropic. Both companies use data-center capacity and have commercial interests in the development of AI infrastructure.
 
 *Dale Joseph is the author of* Thought Partners: Preserving Cognitive Sovereignty in the Age of AI *and founder of the Emergence Institute. He worked for years as a consultant helping install hospital networks before turning to writing and systems thinking. He lives in Boynton Beach, Florida.*
